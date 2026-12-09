@@ -36,7 +36,7 @@ Halaman tujuan utama ketika QR Code di pohon dipindai:
 
 ---
 
-## 🔄 Alur Kerja Sistem
+## 🔄 Alur Kerja Sistem **("halaman /admin)**
 
 ```text
 [1. Penanaman Bibit] 

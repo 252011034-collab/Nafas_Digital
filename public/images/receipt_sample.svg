@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960" role="img" aria-label="Contoh bukti transfer donasi">
+  <rect width="720" height="960" fill="#F8FAF8"/>
+  <rect x="60" y="60" width="600" height="840" rx="24" fill="#FFFFFF" stroke="#C1C8C2" stroke-width="2"/>
+  <rect x="60" y="60" width="600" height="120" rx="24" fill="#143A2A"/>
+  <rect x="60" y="150" width="600" height="30" fill="#143A2A"/>
+  <text x="360" y="112" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">BUKTI TRANSFER</text>
+  <text x="360" y="146" fill="#C2ECD4" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">Bank Nusantara Digital</text>
+
+  <text x="100" y="230" fill="#414844" font-family="Arial, sans-serif" font-size="14">STATUS TRANSAKSI</text>
+  <rect x="100" y="244" width="150" height="38" rx="19" fill="#D0FAE2"/>
+  <text x="175" y="269" fill="#143A2A" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">BERHASIL</text>
+
+  <text x="100" y="330" fill="#717973" font-family="Arial, sans-serif" font-size="14">TANGGAL</text>
+  <text x="100" y="356" fill="#143A2A" font-family="Arial, sans-serif" font-size="18">01 Desember 2026 • 09:42 WIB</text>
+
+  <line x1="100" y1="390" x2="620" y2="390" stroke="#E6EFE9" stroke-width="2"/>
+
+  <text x="100" y="430" fill="#717973" font-family="Arial, sans-serif" font-size="14">PENGIRIM</text>
+  <text x="100" y="458" fill="#143A2A" font-family="Arial, sans-serif" font-size="20" font-weight="bold">DONATUR NAFAS DIGITAL</text>
+
+  <text x="100" y="510" fill="#717973" font-family="Arial, sans-serif" font-size="14">TUJUAN</text>
+  <text x="100" y="538" fill="#143A2A" font-family="Arial, sans-serif" font-size="18">Yayasan Nafas Digital</text>
+  <text x="100" y="562" fill="#414844" font-family="Arial, sans-serif" font-size="14">Rekening 8820-1199-2027</text>
+
+  <line x1="100" y1="596" x2="620" y2="596" stroke="#E6EFE9" stroke-width="2"/>
+
+  <text x="100" y="640" fill="#717973" font-family="Arial, sans-serif" font-size="14">NOMINAL TRANSFER</text>
+  <text x="100" y="686" fill="#143A2A" font-family="Arial, sans-serif" font-size="40" font-weight="bold">Rp 450.000</text>
+
+  <text x="100" y="740" fill="#717973" font-family="Arial, sans-serif" font-size="14">BERITA</text>
+  <text x="100" y="766" fill="#414844" font-family="Arial, sans-serif" font-size="16">Adopsi pohon Gunung Arjuno</text>
+
+  <rect x="100" y="806" width="520" height="54" rx="12" fill="#EFF4F0" stroke="#C1C8C2" stroke-dasharray="6 6"/>
+  <text x="360" y="839" fill="#414844" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Dokumen ini adalah contoh bukti untuk keperluan demo.</text>
+
+  <text x="360" y="892" fill="#717973" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">Nafas Digital • Transparansi Reboisasi</text>
+</svg>
